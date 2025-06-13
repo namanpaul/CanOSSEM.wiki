@@ -4,6 +4,4 @@ The Canadian Optimized Statistical Smoke Exposure Model (CanOSSEM) was developed
 Several improvements have been made to CanOSSEM since the initial funding investment, such as the expansion of the spatial grid to cover more populated CanOSSEM raster cells and extension of the time series to include three additional years (2020-2023).
 
 
-**[Data](https://github.com/namanpaul/CanOSSEM/wiki/Data) **
-**[Code](https://github.com/namanpaul/CanOSSEM/wiki/Code)**
-**[Publications](https://github.com/namanpaul/CanOSSEM/wiki/Publications)**
+**[Data](https://github.com/namanpaul/CanOSSEM/wiki/Data)**          **[Code](https://github.com/namanpaul/CanOSSEM/wiki/Code)**          **[Publications](https://github.com/namanpaul/CanOSSEM/wiki/Publications)**
