@@ -1,0 +1,1 @@
+OpenAI. (2025). Logo for CanOSSEM (Canadian Optimized Statistical Smoke Exposure Model) [AI-generated image]. ChatGPT. https://chat.openai.com/
